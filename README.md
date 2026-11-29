@@ -1,8 +1,9 @@
-- 👋 Hi, I’m @alkaakin
-- 👀 I’m interested in learning to code, especially with Python. 
-- 🌱 I’m currently learning Python, Flask, PostgreSQL, CSS
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👋 Hi, I’m @alkaakin.
+   
+- I’m interested in understanding LLMs/Generative AI better.
+- I’m currently learning python, TypeScript and AI assisted coding.
+
+You can reach me at aleksi.kaakinen@outlook.com. 
 
 <!---
 alkaakin/alkaakin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
