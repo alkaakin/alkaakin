@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @alkaakin.
-   
-- I’m interested in understanding LLMs/Generative AI better.
+- My academic background is LL.M. + B.Sc.
+- I’m interested in understanding LLMs/Generative AI better, especially how they transform our society at large.
 - I’m currently learning python, TypeScript and AI assisted coding.
 
 You can reach me at aleksi.kaakinen@outlook.com. 
